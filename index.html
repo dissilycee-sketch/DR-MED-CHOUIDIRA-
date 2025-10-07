@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>منصة التحدي التكنولوجي</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://kit.fontawesome.com/a2d9d6a6f2.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<!-- الصفحة الأولى -->
+<section id="page-info" class="page active">
+  <div class="glass-card">
+    <h1>💡 منصة التحدي التكنولوجي 💡</h1>
+    <input type="text" id="student-name" placeholder="الاسم واللقب">
+    <input type="text" id="student-class" placeholder="القسم">
+    <select id="student-level">
+      <option value="">اختر المستوى</option>
+      <option value="1">السنة الأولى ثانوي</option>
+      <option value="2">السنة الثانية تقني رياضي</option>
+    </select>
+    <button onclick="nextPage('page-info','page-select')">التالي</button>
+  </div>
+</section>
+
+<!-- اختيار التحدي -->
+<section id="page-select" class="page">
+  <div class="glass-card">
+    <h2>🏆 اختر التحدي</h2>
+    <select id="challenge-choice">
+      <option value="">اختر التحدي</option>
+      <option value="masaa">المسعى التكنولوجي</option>
+      <option value="a0">تحليل A0</option>
+      <option value="fast">تحليل FAST</option>
+      <option value="institution">المخطط المحيطي للمؤسسة الإنتاجية</option>
+      <option value="value">تحليل القيمة</option>
+      <option value="function">التحليل الوظيفي</option>
+    </select>
+    <button id="start-btn" onclick="startChallenge()">ابدأ التحدي</button>
+  </div>
+</section>
+
+<!-- الأسئلة -->
+<section id="page-quiz" class="page">
+  <div class="glass-card">
+    <h2 id="challenge-title"></h2>
+    <div id="question-box" class="question-box"></div>
+    <div id="answers" class="answers"></div>
+    <button id="next-btn" onclick="nextQuestion()">السؤال التالي</button>
+  </div>
+</section>
+
+<!-- الشهادة -->
+<section id="page-certificate" class="page">
+  <div class="certificate-box">
+    <h2>🏅 شهادة إنجاز التحدي</h2>
+    <p id="cert-name"></p>
+    <p id="cert-challenge"></p>
+    <p id="cert-score"></p>
+    <p id="cert-feedback"></p>
+    <div class="cert-buttons">
+      <button onclick="retryChallenge()">🔁 إعادة التحدي</button>
+      <button onclick="restart()">🏠 العودة للرئيسية</button>
+    </div>
+  </div>
+</section>
+
+<!-- 💬 الرسالة الاستفزازية -->
+<div id="robot-message" class="robot-message"></div>
+
+<footer>DESIGNED BY DR CHOUIDIRA MOHAMED</footer>
+<script src="script.js"></script>
+</body>
+</html>
